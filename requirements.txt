@@ -1,0 +1,6 @@
+pytest==8.3.2
+playwright==1.55.0
+pytest-html==4.1.1
+pytest-xdist
+pytest-rerunfailures
+allure-pytest
