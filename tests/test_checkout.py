@@ -24,10 +24,10 @@ def test_place_order_success_flow(page):
     expect(order_modal).to_be_visible()
 
     # Fill form using the known input IDs used by DemoBlaze
-    order_modal.locator("#name").fill("Test User")
+    order_modal.locator("#name").fill("Haripriya Goyani")
     order_modal.locator("#country").fill("UK")
     order_modal.locator("#city").fill("London")
-    order_modal.locator("#card").fill("4242424242424242")
+    order_modal.locator("#card").fill("9007900790079007")
     order_modal.locator("#month").fill("12")
     order_modal.locator("#year").fill("2030")
 

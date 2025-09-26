@@ -12,8 +12,8 @@ def test_login_negative_shows_error(page):
     expect(modal).to_be_visible()
 
     # Scope inputs to visible modal (avoid hidden duplicates)
-    modal.locator("#loginusername, #sign-username, input[id*=username]").first.fill("invalid_user_123")
-    modal.locator("#loginpassword, #sign-password, input[id*=password]").first.fill("wrong_password")
+    modal.locator("#loginusername, #sign-username, input[id*=username]").first.fill("Haripriya")
+    modal.locator("#loginpassword, #sign-password, input[id*=password]").first.fill("Sahil007@")
     modal.get_by_role("button", name="Log in", exact=True).click()
 
     # Assert dialog still visible (login failed)
