@@ -30,7 +30,7 @@ def test_add_single_item_updates_cart(page):
 @pytest.mark.e2e
 def test_remove_item_updates_total(page):
     """
-    Scenario: Remove an item from the cart and verify total updates
+    Scenario: Remove an item from the cart and verify total updates..
     Why automate: Ensures cart integrity and user trust.
     """
     open_first_product_from_home(page)

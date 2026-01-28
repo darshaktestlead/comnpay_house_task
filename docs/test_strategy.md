@@ -132,3 +132,4 @@ Each test in `tests/pom/test_e2e_pom.py` has a **docstring** explaining the scen
 ```bash
 pytest -v --browser chromium --headed
 pytest -v --html=report.html --self-contained-html
+..

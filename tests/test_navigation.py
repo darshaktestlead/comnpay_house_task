@@ -3,7 +3,7 @@ import pytest
 @pytest.mark.smoke
 def test_category_navigation_lists_items(page):
     """
-    Scenario: Navigate through categories and verify that items render
+    Scenario: Navigate through categories and verify that items render..
     Why automate: Ensures basic discoverability/navigation works.
     """
     for cat in ["Phones", "Laptops", "Monitors"]:

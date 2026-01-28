@@ -6,7 +6,7 @@ from .utils import open_first_product_from_home, add_current_product_to_cart_via
 def test_place_order_success_flow(page):
     """
     Scenario: Add a product, open cart, place order successfully
-    Why automate: End-to-end purchase path is the most critical user journey.
+    Why automate: End-to-end purchase path is the most critical user journey...
     """
     # Go to a product and add to cart
     open_first_product_from_home(page)

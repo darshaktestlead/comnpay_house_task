@@ -5,7 +5,7 @@ from playwright.sync_api import expect
 def test_login_negative_shows_error(page):
     """
     Scenario: Attempt to login with invalid credentials
-    Why automate: Negative path is a fast, stable regression check for auth modal behaviour.
+    Why automate: Negative path is a fast, stable regression check for auth modal behaviour...
     """
     page.get_by_role("link", name="Log in", exact=True).click()
     modal = page.get_by_role("dialog", name="Log in")

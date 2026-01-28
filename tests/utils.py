@@ -15,7 +15,7 @@ def open_first_product_from_home(page):
     # Click the link to navigate to product detail
     first_link.click()
 
-    # Ensure we actually navigated to product detail
+    # Ensure we actually navigated to product detail..
     import re
     page.wait_for_url(re.compile(r"prod\.html"))
     # Wait for detail title and Add to cart link

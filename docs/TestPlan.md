@@ -61,7 +61,7 @@
 
 **Exit**  
 - All 5 automated tests pass locally (Chromium) and are reproducible.
-- No critical defects open against the tested flows.
+- No critical defects open against the tested flows
 
 ---
 
@@ -97,4 +97,4 @@
 
 - Day 1: Exploratory + plan + POM skeleton.
 - Day 2: Implement tests + stabilize waits/selectors.
-- Day 3: Docs + polish + reports.
+- Day 3: Docs + polish + reports..
